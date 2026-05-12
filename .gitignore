@@ -1,0 +1,7 @@
+# Ignore python temporary files
+__pycache__/
+*.py[cod]
+
+# Ignore Google Cloud credentials and keys
+*.json
+.env

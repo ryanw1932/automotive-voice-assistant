@@ -1,0 +1,1001 @@
+utterance,intent
+I'm roasting.,hvac_control
+crack the back right window.,window_control
+Set the air to 23.,hvac_control
+Set the air to 72.,hvac_control
+shut the front window.,window_control
+Turn the ac crank.,hvac_control
+"Need some air, shut the passenger's.",window_control
+Put on my classic rock playlist on the radio.,media_control
+Crank the album.,media_control
+Can we get some sauna relief?,hvac_control
+"I can't hear my thoughts over this music, soften it.",media_control
+Switch the audio to the aux.,media_control
+"This playlist is amazing, next it.",media_control
+"I can't hear my thoughts over this music, kill it.",media_control
+unmute the song.,media_control
+Can you close the front?,window_control
+Give me some fully raise on the driver's.,window_control
+"It's smoky, raise the sunroof side.",window_control
+What is this tune?,media_control
+"Seal up the car, it's dusty outside.",window_control
+Let's shuffle the playlist from Apple Music.,media_control
+Make it ideal in here.,hvac_control
+Make it fresh in here.,hvac_control
+Is the moonroof window roll down?,window_control
+The windshield is steamed up.,hvac_control
+I want the passenger's window a tiny amount shut.,window_control
+Crank the beat.,media_control
+"Need some air, roll down the moonroof.",window_control
+"It's too quiet in here, slide the glass.",window_control
+Make it perfect in here.,hvac_control
+blast the track.,media_control
+I want the rear window fully drop.,window_control
+Set the air to lo.,hvac_control
+Turn the defroster decrease.,hvac_control
+Make it bearable in here.,hvac_control
+Is the defroster on?,hvac_control
+roll up the sunroof window.,window_control
+play some r&b.,media_control
+"It's smoky, vent the back left side.",window_control
+Let's play the song from the radio.,media_control
+It's a tundra in here.,hvac_control
+Can you crack the driver's?,window_control
+I want the back left window slightly crack.,window_control
+"Seal up the car, it's stuffy outside.",window_control
+I need the temperature on 19.,hvac_control
+"It's too quiet in here, raise the glass.",window_control
+The windshield is blurry.,hvac_control
+I'm feeling some country right now.,media_control
+Is the passenger's window open?,window_control
+"It's too stuffy in here, shut the glass.",window_control
+previous to the next song.,media_control
+Set the air to 68.,hvac_control
+"Need some air, drop the rear.",window_control
+I'm boiling.,hvac_control
+The the climate control needs to be adjusted.,hvac_control
+shuffle some classical.,media_control
+resume some heavy metal.,media_control
+increase the ac.,hvac_control
+"It's noisy, seal the passenger's side.",window_control
+close the all the window.,window_control
+roll up the windows a bit.,window_control
+The the temperature needs to be max outed.,hvac_control
+"It's quiet, seal the sunroof side.",window_control
+stop some heavy metal.,media_control
+"I can't hear my thoughts over this music, turn up it.",media_control
+Is the sunroof window roll up?,window_control
+I'm melting.,hvac_control
+Is the side window slide?,window_control
+Crank the playlist.,media_control
+"Need some air, close the front.",window_control
+Put on my heavy metal playlist on the radio.,media_control
+shut the sunroof window.,window_control
+"It's stuffy, roll up the sunroof side.",window_control
+"It's humid, roll down the moonroof side.",window_control
+Let's put on the audiobook from the aux.,media_control
+roll up the moonroof window.,window_control
+Put on my classic rock playlist on Spotify.,media_control
+Set the air to 21.,hvac_control
+loop some classic rock.,media_control
+Let's resume the beat from Apple Music.,media_control
+Is the back right window close?,window_control
+Switch the audio to the radio.,media_control
+I want the moonroof window a smidge open.,window_control
+Turn the climate control increase.,hvac_control
+Can you slide the side?,window_control
+Let's find the audiobook from Apple Music.,media_control
+Can we get some tundra relief?,hvac_control
+Can you roll down the rear?,window_control
+Give me some a tiny amount open on the all the.,window_control
+turn up the ac.,hvac_control
+"Need some air, slide the sunroof.",window_control
+put on some heavy metal.,media_control
+I'm shivering.,hvac_control
+I'm feeling some heavy metal right now.,media_control
+turn up the vents.,hvac_control
+blast the playlist.,media_control
+"This album is amazing, skip it.",media_control
+kill the podcast.,media_control
+adjust the blowers.,hvac_control
+kill the song.,media_control
+decrease the air.,hvac_control
+"It's stuffy, vent the all the side.",window_control
+Can we get some desert relief?,hvac_control
+max out the temperature.,hvac_control
+pause to the next playlist.,media_control
+Let's loop the track from SiriusXM.,media_control
+crank the podcast.,media_control
+"This station is trash, play it.",media_control
+Turn the air drop.,hvac_control
+I want the passenger's window all the way slide.,window_control
+find some pop.,media_control
+The the heat needs to be blasted.,hvac_control
+"I can't hear my thoughts over this music, mute it.",media_control
+"Seal up the car, it's smoky outside.",window_control
+Set the air to mid.,hvac_control
+loop to the next track.,media_control
+What is this beat?,media_control
+Can we get some refrigerator relief?,hvac_control
+"I can't hear my thoughts over this music, crank it.",media_control
+kill the tune.,media_control
+The the climate control needs to be droped.,hvac_control
+increase the fan.,hvac_control
+It's a volcano in here.,hvac_control
+Put on my classical playlist on Bluetooth.,media_control
+Can we get some furnace relief?,hvac_control
+Let's resume the audiobook from Bluetooth.,media_control
+I want the back left window slightly drop.,window_control
+Can you roll up the front?,window_control
+Make it comfortable in here.,hvac_control
+Can we get some glacier relief?,hvac_control
+put on to the next audiobook.,media_control
+Can we get some steam room relief?,hvac_control
+Let's next the audiobook from Apple Music.,media_control
+The the vents needs to be droped.,hvac_control
+"Need some air, shut the front.",window_control
+Can we get some oven relief?,hvac_control
+"I can't hear my thoughts over this music, blast it.",media_control
+The the air needs to be lowered.,hvac_control
+It's getting freezing in the back.,hvac_control
+skip to the next song.,media_control
+"This station is too loud, play it.",media_control
+Is the back left window crack?,window_control
+Is the blowers on?,hvac_control
+It's a desert in here.,hvac_control
+previous to the next audiobook.,media_control
+I want the front window fully vent.,window_control
+open the moonroof window.,window_control
+Turn the defroster max out.,hvac_control
+turn up the tune.,media_control
+I need the blowers on 17.,hvac_control
+Is the air on?,hvac_control
+close the windows slightly.,window_control
+Put on my jazz playlist on Pandora.,media_control
+I need the air on 22.,hvac_control
+"It's too quiet in here, shut the glass.",window_control
+soften the track.,media_control
+It's getting cold in the back.,hvac_control
+Turn the temperature max out.,hvac_control
+I need the defroster on 21.,hvac_control
+I need the defroster on 18.,hvac_control
+I want the all the window halfway crack.,window_control
+I need the defroster on 16.,hvac_control
+I'm feeling some indie right now.,media_control
+Can you raise the sunroof?,window_control
+Switch the audio to Bluetooth.,media_control
+The windshield is misty.,hvac_control
+shut the passenger's window.,window_control
+seal the windows just a notch.,window_control
+"It's too quiet in here, close the glass.",window_control
+Can you crack the all the?,window_control
+Let's resume the podcast from Apple Music.,media_control
+lower the blowers.,hvac_control
+Turn the climate control kill.,hvac_control
+Can you roll down the all the?,window_control
+resume some indie.,media_control
+Let's next the audiobook from the aux.,media_control
+"Need some air, roll up the passenger's.",window_control
+Can you close the passenger's?,window_control
+Is the passenger's window drop?,window_control
+"It's too humid in here, shut the glass.",window_control
+Switch the audio to Pandora.,media_control
+crank the playlist.,media_control
+I'm feeling some jazz right now.,media_control
+Put on my techno playlist on USB.,media_control
+It's a glacier in here.,hvac_control
+"It's too humid in here, roll down the glass.",window_control
+"I can't hear my thoughts over this music, lower it.",media_control
+The the temperature needs to be bump uped.,hvac_control
+crack the windows slightly.,window_control
+I want the moonroof window fully slide.,window_control
+Is the heat on?,hvac_control
+The the air needs to be bump uped.,hvac_control
+kill the station.,media_control
+It's a steam room in here.,hvac_control
+Give me some fully open on the sunroof.,window_control
+"It's dusty, roll up the moonroof side.",window_control
+I want the back right window slightly drop.,window_control
+raise the sunroof window.,window_control
+The windshield is opaque.,hvac_control
+Can we get some ice box relief?,hvac_control
+"It's dusty, seal the back left side.",window_control
+Can you crack the sunroof?,window_control
+Let's play the audiobook from Bluetooth.,media_control
+vent the windows fully.,window_control
+I need the air on 70.,hvac_control
+"This audiobook is fire, next it.",media_control
+"It's smelly, vent the front side.",window_control
+Can you crack the back left?,window_control
+It's a freezer in here.,hvac_control
+Is the moonroof window slide?,window_control
+Let's play the beat from Bluetooth.,media_control
+turn up the beat.,media_control
+Is the rear window raise?,window_control
+Switch the audio to Apple Music.,media_control
+"This station is boring, stop it.",media_control
+shut the windows all the way.,window_control
+I'm feeling some classical right now.,media_control
+Set the air to 16.,hvac_control
+"Seal up the car, it's smelly outside.",window_control
+Give me some a smidge crack on the all the.,window_control
+unmute the beat.,media_control
+Set the air to 20.,hvac_control
+Put on my jazz playlist on SiriusXM.,media_control
+Give me some halfway seal on the back right.,window_control
+"It's too humid in here, close the glass.",window_control
+The the blowers needs to be turn uped.,hvac_control
+Give me some a tiny amount open on the moonroof.,window_control
+drop the windows fully.,window_control
+blast the audiobook.,media_control
+"This album is boring, pause it.",media_control
+The windshield is iced over.,hvac_control
+Give me some a bit roll down on the all the.,window_control
+close the windows a bit.,window_control
+"Need some air, slide the back left.",window_control
+Turn the vents bump up.,hvac_control
+Crank the station.,media_control
+"Need some air, drop the back right.",window_control
+Switch the audio to SiriusXM.,media_control
+The the vents needs to be cranked.,hvac_control
+I want the back right window all the way vent.,window_control
+Is the climate control on?,hvac_control
+Let's skip the album from Apple Music.,media_control
+"It's smoky, crack the moonroof side.",window_control
+Put on my jazz playlist on Bluetooth.,media_control
+"It's too dusty in here, open the glass.",window_control
+"This beat is boring, pause it.",media_control
+Give me some slightly roll up on the side.,window_control
+"I can't hear my thoughts over this music, quiet down it.",media_control
+kill the fan.,hvac_control
+Turn the heat turn up.,hvac_control
+seal the front window.,window_control
+"It's quiet, shut the rear side.",window_control
+Crank the podcast.,media_control
+Put on my classical playlist on Spotify.,media_control
+"This podcast is trash, resume it.",media_control
+What is this audiobook?,media_control
+loop to the next playlist.,media_control
+"It's too smoky in here, shut the glass.",window_control
+I want the moonroof window just a notch slide.,window_control
+Can we get some volcano relief?,hvac_control
+Crank the tune.,media_control
+I'm toasty.,hvac_control
+I'm stuffy.,hvac_control
+"This track is too loud, put on it.",media_control
+find to the next station.,media_control
+"It's too smoky in here, roll down the glass.",window_control
+Set the air to 70.,hvac_control
+stop to the next beat.,media_control
+I want the back left window fully shut.,window_control
+play to the next playlist.,media_control
+I want the passenger's window fully shut.,window_control
+Put on my country playlist on Pandora.,media_control
+Is the back right window slide?,window_control
+It's getting parched in the back.,hvac_control
+Can you drop the rear?,window_control
+shuffle to the next audiobook.,media_control
+It's getting chilly in the back.,hvac_control
+"Seal up the car, it's windy outside.",window_control
+decrease the fan.,hvac_control
+"This track is boring, put on it.",media_control
+It's a furnace in here.,hvac_control
+It's getting roasting in the back.,hvac_control
+I'm feeling some lo-fi right now.,media_control
+slide the passenger's window.,window_control
+Turn the fan blast.,hvac_control
+Is the vents on?,hvac_control
+Can you close the sunroof?,window_control
+I want the passenger's window a smidge roll down.,window_control
+I'm cold.,hvac_control
+"It's quiet, raise the sunroof side.",window_control
+Put on my folk playlist on Bluetooth.,media_control
+I'm feeling some folk right now.,media_control
+Switch the audio to USB.,media_control
+Let's pause the podcast from Spotify.,media_control
+I want the all the window a tiny amount drop.,window_control
+Set the air to 17.,hvac_control
+stop to the next station.,media_control
+Turn the ac blast.,hvac_control
+Let's previous the station from Spotify.,media_control
+Can you crack the moonroof?,window_control
+play some classic rock.,media_control
+Give me some just a notch drop on the side.,window_control
+"Seal up the car, it's noisy outside.",window_control
+"Need some air, crack the back left.",window_control
+It's getting melting in the back.,hvac_control
+I need the vents on 22.,hvac_control
+Can we get some swamp relief?,hvac_control
+I'm feeling some classic rock right now.,media_control
+It's a refrigerator in here.,hvac_control
+mute the playlist.,media_control
+The the air needs to be cranked.,hvac_control
+kill the climate control.,hvac_control
+"It's smoky, close the moonroof side.",window_control
+Put on my country playlist on Spotify.,media_control
+The the defroster needs to be lowered.,hvac_control
+"Need some air, drop the side.",window_control
+"It's windy, slide the back left side.",window_control
+"It's too dusty in here, close the glass.",window_control
+What is this station?,media_control
+vent the front window.,window_control
+lower the climate control.,hvac_control
+I want the back left window all the way close.,window_control
+I want the all the window slightly raise.,window_control
+Give me some just a notch seal on the sunroof.,window_control
+Let's previous the beat from the aux.,media_control
+Make it chilled in here.,hvac_control
+"This beat is classic, resume it.",media_control
+"Need some air, vent the front.",window_control
+What is this album?,media_control
+"This track is trash, put on it.",media_control
+"This tune is trash, next it.",media_control
+raise the back right window.,window_control
+I want the sunroof window a tiny amount raise.,window_control
+Give me some a tiny amount close on the sunroof.,window_control
+unmute the album.,media_control
+Put on my folk playlist on the aux.,media_control
+It's a swamp in here.,hvac_control
+Crank the song.,media_control
+"It's too smoky in here, open the glass.",window_control
+lower the station.,media_control
+"It's quiet, roll up the sunroof side.",window_control
+decrease the ac.,hvac_control
+Give me some halfway slide on the moonroof.,window_control
+Give me some a tiny amount open on the back right.,window_control
+I need the blowers on 21.,hvac_control
+drop the windows a bit.,window_control
+Let's put on the playlist from the radio.,media_control
+What is this playlist?,media_control
+Give me some just a notch slide on the back right.,window_control
+"This audiobook is classic, shuffle it.",media_control
+Give me some just a notch shut on the passenger's.,window_control
+"This track is classic, skip it.",media_control
+Can you raise the back right?,window_control
+What is this song?,media_control
+Can you slide the all the?,window_control
+Can you open the back left?,window_control
+"Need some air, vent the passenger's.",window_control
+Put on my folk playlist on Apple Music.,media_control
+I need the temperature on 70.,hvac_control
+put on some 90s hip hop.,media_control
+Is the fan on?,hvac_control
+"It's windy, roll down the rear side.",window_control
+"It's quiet, raise the rear side.",window_control
+Let's put on the album from USB.,media_control
+shuffle some heavy metal.,media_control
+unmute the playlist.,media_control
+I'm feeling some r&b right now.,media_control
+drop the fan.,hvac_control
+Give me some a smidge crack on the rear.,window_control
+"It's too smoky in here, roll up the glass.",window_control
+roll down the windows a smidge.,window_control
+roll down the front window.,window_control
+lower the defroster.,hvac_control
+"This beat is too loud, pause it.",media_control
+"Need some air, drop the driver's.",window_control
+"Need some air, roll down the side.",window_control
+"This song is fire, stop it.",media_control
+Give me some just a notch shut on the side.,window_control
+I'm parched.,hvac_control
+It's a ice box in here.,hvac_control
+shut the side window.,window_control
+Set the air to 22.,hvac_control
+Is the temperature on?,hvac_control
+"This tune is classic, stop it.",media_control
+Make it cozy in here.,hvac_control
+Is the driver's window slide?,window_control
+"It's too noisy in here, drop the glass.",window_control
+It's a oven in here.,hvac_control
+Can you shut the sunroof?,window_control
+I'm feeling some pop right now.,media_control
+Give me some a smidge close on the front.,window_control
+crack the sunroof window.,window_control
+shuffle to the next playlist.,media_control
+The the defroster needs to be droped.,hvac_control
+"It's dusty, crack the passenger's side.",window_control
+resume some classic rock.,media_control
+Turn the climate control shut off.,hvac_control
+slide the side window.,window_control
+"Need some air, vent the back right.",window_control
+Let's stop the beat from Apple Music.,media_control
+Is the ac on?,hvac_control
+drop the climate control.,hvac_control
+Let's find the station from Apple Music.,media_control
+roll up the front window.,window_control
+The the climate control needs to be blasted.,hvac_control
+Can you vent the moonroof?,window_control
+Can you shut the back left?,window_control
+resume to the next album.,media_control
+Turn the blowers crank.,hvac_control
+"It's quiet, drop the rear side.",window_control
+What is this track?,media_control
+skip some jazz.,media_control
+turn up the climate control.,hvac_control
+Set the air to 75.,hvac_control
+Turn the air lower.,hvac_control
+raise the back left window.,window_control
+Crank the audiobook.,media_control
+Turn the air blast.,hvac_control
+mute the podcast.,media_control
+I need the ac on 75.,hvac_control
+Can you raise the passenger's?,window_control
+It's getting clammy in the back.,hvac_control
+"It's too noisy in here, close the glass.",window_control
+"It's too stuffy in here, raise the glass.",window_control
+roll down the windows all the way.,window_control
+raise the windows a tiny amount.,window_control
+"This station is too loud, find it.",media_control
+Let's next the playlist from Apple Music.,media_control
+"It's smelly, crack the passenger's side.",window_control
+soften the station.,media_control
+turn up the album.,media_control
+I need the air on lo.,hvac_control
+"It's humid, roll down the side side.",window_control
+I want the passenger's window a bit slide.,window_control
+quiet down the beat.,media_control
+Give me some a smidge crack on the driver's.,window_control
+I want the back right window slightly seal.,window_control
+I'm sweating.,hvac_control
+quiet down the tune.,media_control
+Can you drop the side?,window_control
+Give me some just a notch raise on the moonroof.,window_control
+The windshield is cloudy.,hvac_control
+Give me some a bit close on the side.,window_control
+Is the moonroof window close?,window_control
+Turn the heat max out.,hvac_control
+The windshield is foggy.,hvac_control
+"This podcast is garbage, play it.",media_control
+crank the album.,media_control
+The the heat needs to be cranked.,hvac_control
+find some country.,media_control
+Give me some a tiny amount roll up on the driver's.,window_control
+decrease the defroster.,hvac_control
+Is the passenger's window vent?,window_control
+pause some lo-fi.,media_control
+Is the sunroof window vent?,window_control
+Give me some all the way slide on the rear.,window_control
+"Need some air, seal the back left.",window_control
+Give me some all the way slide on the back left.,window_control
+"Seal up the car, it's quiet outside.",window_control
+I want the back right window just a notch drop.,window_control
+Is the back left window vent?,window_control
+roll up the windows all the way.,window_control
+"Need some air, crack the driver's.",window_control
+"Need some air, slide the rear.",window_control
+Is the front window close?,window_control
+Let's shuffle the playlist from Pandora.,media_control
+vent the windows just a notch.,window_control
+loop to the next tune.,media_control
+It's getting shivering in the back.,hvac_control
+shut the windows fully.,window_control
+"Need some air, raise the moonroof.",window_control
+"This track is boring, shuffle it.",media_control
+"Need some air, vent the side.",window_control
+soften the album.,media_control
+close the driver's window.,window_control
+Is the moonroof window drop?,window_control
+"Need some air, roll up the side.",window_control
+shuffle some indie.,media_control
+"It's smoky, shut the back right side.",window_control
+play to the next track.,media_control
+Set the air to 25.,hvac_control
+pause to the next beat.,media_control
+loop some pop.,media_control
+Turn the fan bump up.,hvac_control
+Put on my classical playlist on Pandora.,media_control
+Can you seal the passenger's?,window_control
+"It's stuffy, crack the sunroof side.",window_control
+Put on my r&b playlist on the aux.,media_control
+"It's humid, crack the side side.",window_control
+The the air needs to be killed.,hvac_control
+Is the driver's window roll down?,window_control
+Put on my classical playlist on SiriusXM.,media_control
+slide the windows all the way.,window_control
+I need the blowers on 70.,hvac_control
+pause some r&b.,media_control
+I want the passenger's window a smidge open.,window_control
+Set the air to 18.,hvac_control
+Let's loop the playlist from the aux.,media_control
+Give me some fully roll up on the sunroof.,window_control
+I need the vents on 24.,hvac_control
+What is this podcast?,media_control
+I'm freezing.,hvac_control
+Let's skip the podcast from SiriusXM.,media_control
+"This station is boring, put on it.",media_control
+"This song is amazing, previous it.",media_control
+"This podcast is boring, previous it.",media_control
+"It's dusty, crack the side side.",window_control
+I want the back right window just a notch raise.,window_control
+Is the side window roll down?,window_control
+"It's stuffy, raise the back right side.",window_control
+I need the temperature on 16.,hvac_control
+I want the passenger's window a bit vent.,window_control
+"It's humid, seal the side side.",window_control
+Switch the audio to Spotify.,media_control
+Can you crack the front?,window_control
+"This beat is trash, shuffle it.",media_control
+shut the windows a bit.,window_control
+"Seal up the car, it's humid outside.",window_control
+Let's loop the playlist from Pandora.,media_control
+Give me some a smidge seal on the sunroof.,window_control
+Can you shut the front?,window_control
+Turn the climate control drop.,hvac_control
+The the blowers needs to be lowered.,hvac_control
+raise the moonroof window.,window_control
+Turn the heat decrease.,hvac_control
+adjust the ac.,hvac_control
+"It's smoky, close the driver's side.",window_control
+"It's too quiet in here, seal the glass.",window_control
+It's getting boiling in the back.,hvac_control
+Let's play the song from Apple Music.,media_control
+"This song is too loud, stop it.",media_control
+Give me some just a notch roll down on the driver's.,window_control
+"It's too noisy in here, slide the glass.",window_control
+Can you shut the side?,window_control
+put on to the next station.,media_control
+Give me some just a notch vent on the moonroof.,window_control
+I need the blowers on 16.,hvac_control
+Crank the track.,media_control
+I need the defroster on lo.,hvac_control
+"It's quiet, vent the side side.",window_control
+Put on my country playlist on SiriusXM.,media_control
+I need the defroster on mid.,hvac_control
+Is the sunroof window drop?,window_control
+It's getting stuffy in the back.,hvac_control
+roll down the windows fully.,window_control
+turn up the temperature.,hvac_control
+Can you roll up the driver's?,window_control
+Turn the air turn up.,hvac_control
+I need the climate control on 70.,hvac_control
+Let's stop the track from Bluetooth.,media_control
+I'm clammy.,hvac_control
+vent the back left window.,window_control
+shut the driver's window.,window_control
+The the blowers needs to be blasted.,hvac_control
+Can you open the moonroof?,window_control
+previous to the next podcast.,media_control
+"Need some air, vent the back left.",window_control
+It's a sauna in here.,hvac_control
+bump up the climate control.,hvac_control
+roll down the passenger's window.,window_control
+"This song is classic, stop it.",media_control
+slide the moonroof window.,window_control
+Put on my lo-fi playlist on Bluetooth.,media_control
+I want the side window just a notch seal.,window_control
+I need the heat on 17.,hvac_control
+Set the air to 19.,hvac_control
+Let's resume the track from the radio.,media_control
+Give me some a bit raise on the sunroof.,window_control
+Let's play the station from Bluetooth.,media_control
+seal the driver's window.,window_control
+lower the tune.,media_control
+"I can't hear my thoughts over this music, unmute it.",media_control
+"This beat is trash, play it.",media_control
+"It's smelly, slide the all the side.",window_control
+shut the windows just a notch.,window_control
+"This playlist is amazing, resume it.",media_control
+"It's too dusty in here, shut the glass.",window_control
+Is the side window crack?,window_control
+Is the all the window raise?,window_control
+slide the back left window.,window_control
+next some techno.,media_control
+"It's windy, slide the rear side.",window_control
+previous to the next track.,media_control
+max out the ac.,hvac_control
+kill the vents.,hvac_control
+I want the rear window halfway roll up.,window_control
+Give me some fully raise on the passenger's.,window_control
+Is the rear window seal?,window_control
+"It's dusty, slide the back left side.",window_control
+Put on my indie playlist on Bluetooth.,media_control
+"Need some air, drop the back left.",window_control
+The the heat needs to be killed.,hvac_control
+increase the temperature.,hvac_control
+Let's put on the playlist from Spotify.,media_control
+Let's play the podcast from the radio.,media_control
+Turn the temperature crank.,hvac_control
+next some folk.,media_control
+roll up the windows a smidge.,window_control
+"It's quiet, seal the driver's side.",window_control
+increase the climate control.,hvac_control
+Turn the fan shut off.,hvac_control
+Let's stop the playlist from Bluetooth.,media_control
+"It's too stuffy in here, roll up the glass.",window_control
+Let's next the podcast from Pandora.,media_control
+pause to the next podcast.,media_control
+vent the driver's window.,window_control
+"Need some air, seal the moonroof.",window_control
+I need the vents on 68.,hvac_control
+"This tune is awesome, resume it.",media_control
+Let's resume the playlist from Spotify.,media_control
+I want the passenger's window just a notch crack.,window_control
+resume some country.,media_control
+quiet down the station.,media_control
+Can you open the front?,window_control
+Can you raise the back left?,window_control
+I want the front window a smidge seal.,window_control
+I want the driver's window just a notch seal.,window_control
+crank the song.,media_control
+Give me some a bit close on the back left.,window_control
+Can you roll down the moonroof?,window_control
+shut off the defroster.,hvac_control
+"This audiobook is amazing, loop it.",media_control
+"It's too smoky in here, raise the glass.",window_control
+I'm feeling some 90s hip hop right now.,media_control
+open the rear window.,window_control
+"This audiobook is too loud, resume it.",media_control
+mute the track.,media_control
+Give me some fully crack on the sunroof.,window_control
+slide the driver's window.,window_control
+"It's windy, crack the rear side.",window_control
+"It's noisy, roll up the passenger's side.",window_control
+slide the windows just a notch.,window_control
+"Need some air, crack the passenger's.",window_control
+open the windows just a notch.,window_control
+Let's play the station from SiriusXM.,media_control
+adjust the climate control.,hvac_control
+I want the back right window a tiny amount drop.,window_control
+Is the back left window shut?,window_control
+"It's quiet, slide the driver's side.",window_control
+resume to the next audiobook.,media_control
+open the windows a smidge.,window_control
+"This station is awesome, play it.",media_control
+previous some r&b.,media_control
+crack the windows just a notch.,window_control
+Put on my lo-fi playlist on Spotify.,media_control
+seal the moonroof window.,window_control
+"Need some air, seal the passenger's.",window_control
+It's getting sweating in the back.,hvac_control
+I need the heat on 22.,hvac_control
+find some 90s hip hop.,media_control
+stop to the next track.,media_control
+Give me some a bit close on the driver's.,window_control
+"It's quiet, seal the passenger's side.",window_control
+Can you close the driver's?,window_control
+The the temperature needs to be decreaseed.,hvac_control
+Give me some just a notch vent on the rear.,window_control
+next to the next song.,media_control
+resume to the next beat.,media_control
+lower the track.,media_control
+soften the audiobook.,media_control
+Can you raise the front?,window_control
+shut off the climate control.,hvac_control
+Give me some all the way crack on the passenger's.,window_control
+Can you crack the rear?,window_control
+"It's smoky, roll down the moonroof side.",window_control
+I want the front window fully seal.,window_control
+previous some folk.,media_control
+I want the back left window a tiny amount roll up.,window_control
+Put on my techno playlist on Spotify.,media_control
+drop the all the window.,window_control
+I need the defroster on max.,hvac_control
+"It's too windy in here, open the glass.",window_control
+Is the driver's window drop?,window_control
+resume to the next podcast.,media_control
+vent the windows halfway.,window_control
+"It's stuffy, roll down the moonroof side.",window_control
+Can you slide the moonroof?,window_control
+Give me some a bit seal on the driver's.,window_control
+Let's next the song from Pandora.,media_control
+"It's too smoky in here, crack the glass.",window_control
+Put on my r&b playlist on Spotify.,media_control
+The the blowers needs to be droped.,hvac_control
+Let's next the song from Spotify.,media_control
+Is the back right window roll up?,window_control
+"It's dusty, seal the all the side.",window_control
+"This song is classic, skip it.",media_control
+Let's previous the station from Bluetooth.,media_control
+Put on my techno playlist on SiriusXM.,media_control
+Put on my pop playlist on USB.,media_control
+shuffle to the next podcast.,media_control
+Let's loop the beat from the radio.,media_control
+Give me some slightly drop on the rear.,window_control
+The windshield is frosty.,hvac_control
+roll down the windows a bit.,window_control
+stop to the next album.,media_control
+The the temperature needs to be cranked.,hvac_control
+"This album is awesome, shuffle it.",media_control
+"It's stuffy, shut the back left side.",window_control
+I want the sunroof window all the way slide.,window_control
+crank the heat.,hvac_control
+roll up the passenger's window.,window_control
+"This tune is too loud, play it.",media_control
+unmute the station.,media_control
+Give me some just a notch slide on the driver's.,window_control
+Give me some all the way close on the all the.,window_control
+I need the blowers on 25.,hvac_control
+"It's smelly, drop the side side.",window_control
+The the fan needs to be lowered.,hvac_control
+skip to the next track.,media_control
+Give me some slightly shut on the back left.,window_control
+Let's shuffle the album from Bluetooth.,media_control
+Is the moonroof window vent?,window_control
+kill the playlist.,media_control
+Is the back left window seal?,window_control
+I need the vents on 16.,hvac_control
+roll down the windows a tiny amount.,window_control
+roll up the windows slightly.,window_control
+Is the all the window drop?,window_control
+"Need some air, vent the rear.",window_control
+shut the windows a smidge.,window_control
+"It's noisy, crack the back left side.",window_control
+I need the air on 18.,hvac_control
+I want the back left window a bit shut.,window_control
+I'm feeling some techno right now.,media_control
+It's getting toasty in the back.,hvac_control
+The the air needs to be shut offed.,hvac_control
+Let's skip the song from the aux.,media_control
+The the defroster needs to be max outed.,hvac_control
+find some folk.,media_control
+blast the tune.,media_control
+Let's put on the playlist from SiriusXM.,media_control
+Put on my r&b playlist on USB.,media_control
+seal the back right window.,window_control
+next some classical.,media_control
+"It's quiet, open the back right side.",window_control
+The the fan needs to be killed.,hvac_control
+The the fan needs to be bump uped.,hvac_control
+crack the windows a tiny amount.,window_control
+find some classical.,media_control
+The the climate control needs to be turn uped.,hvac_control
+I want the back right window a tiny amount vent.,window_control
+Can you shut the back right?,window_control
+Turn the heat adjust.,hvac_control
+Can you drop the moonroof?,window_control
+quiet down the audiobook.,media_control
+open the passenger's window.,window_control
+I want the front window fully roll up.,window_control
+play some lo-fi.,media_control
+"It's too stuffy in here, close the glass.",window_control
+Can we get some freezer relief?,hvac_control
+"This playlist is fire, put on it.",media_control
+crank the beat.,media_control
+Give me some fully seal on the sunroof.,window_control
+Can you seal the back left?,window_control
+"This audiobook is distracting, shuffle it.",media_control
+"This podcast is garbage, loop it.",media_control
+play some heavy metal.,media_control
+"It's dusty, open the sunroof side.",window_control
+shuffle some country.,media_control
+Put on my pop playlist on Apple Music.,media_control
+"This playlist is distracting, next it.",media_control
+Is the passenger's window close?,window_control
+play to the next station.,media_control
+Is the driver's window open?,window_control
+Let's pause the audiobook from SiriusXM.,media_control
+shuffle to the next beat.,media_control
+stop some indie.,media_control
+I want the back right window halfway slide.,window_control
+"This beat is amazing, resume it.",media_control
+I want the passenger's window a smidge roll up.,window_control
+I need the defroster on 24.,hvac_control
+Give me some a bit raise on the passenger's.,window_control
+Give me some a bit open on the passenger's.,window_control
+"Need some air, raise the side.",window_control
+"It's humid, slide the driver's side.",window_control
+The the air needs to be increaseed.,hvac_control
+Give me some fully close on the back left.,window_control
+"Need some air, raise the driver's.",window_control
+"This album is garbage, skip it.",media_control
+roll up the windows just a notch.,window_control
+close the windows fully.,window_control
+close the front window.,window_control
+Give me some all the way roll down on the moonroof.,window_control
+I'm chilly.,hvac_control
+Turn the ac turn up.,hvac_control
+"It's quiet, drop the back right side.",window_control
+Set the air to max.,hvac_control
+Turn the climate control decrease.,hvac_control
+seal the all the window.,window_control
+"This beat is fire, shuffle it.",media_control
+"This song is distracting, play it.",media_control
+Put on my heavy metal playlist on SiriusXM.,media_control
+Turn the defroster drop.,hvac_control
+Turn the blowers kill.,hvac_control
+Let's resume the song from Apple Music.,media_control
+kill the ac.,hvac_control
+I want the back left window all the way drop.,window_control
+I need the climate control on 72.,hvac_control
+pause some folk.,media_control
+seal the windows a tiny amount.,window_control
+I need the blowers on 24.,hvac_control
+I need the fan on 22.,hvac_control
+seal the windows all the way.,window_control
+Turn the blowers bump up.,hvac_control
+"Need some air, close the rear.",window_control
+"It's too windy in here, raise the glass.",window_control
+I need the fan on 23.,hvac_control
+"It's dusty, roll down the back right side.",window_control
+"This station is awesome, previous it.",media_control
+"It's too noisy in here, open the glass.",window_control
+"This song is awesome, previous it.",media_control
+Can you shut the moonroof?,window_control
+Turn the fan turn up.,hvac_control
+"This audiobook is awesome, play it.",media_control
+Is the moonroof window crack?,window_control
+"This tune is fire, pause it.",media_control
+Put on my techno playlist on Pandora.,media_control
+"Need some air, crack the side.",window_control
+"Need some air, drop the moonroof.",window_control
+close the windows halfway.,window_control
+"It's too noisy in here, roll up the glass.",window_control
+I want the driver's window halfway open.,window_control
+"It's noisy, shut the back left side.",window_control
+"This song is too loud, resume it.",media_control
+The the vents needs to be lowered.,hvac_control
+slide the rear window.,window_control
+"This tune is boring, stop it.",media_control
+Is the all the window seal?,window_control
+The the air needs to be decreaseed.,hvac_control
+find to the next song.,media_control
+"It's too dusty in here, roll down the glass.",window_control
+Is the driver's window close?,window_control
+I want the driver's window a tiny amount seal.,window_control
+previous some country.,media_control
+"It's dusty, close the driver's side.",window_control
+I want the passenger's window just a notch drop.,window_control
+blast the air.,hvac_control
+"This song is garbage, put on it.",media_control
+Give me some a tiny amount vent on the front.,window_control
+Can you open the side?,window_control
+Give me some slightly shut on the sunroof.,window_control
+Give me some a tiny amount drop on the side.,window_control
+Give me some a tiny amount shut on the back left.,window_control
+"It's smelly, shut the driver's side.",window_control
+"Need some air, raise the all the.",window_control
+stop to the next song.,media_control
+Let's skip the audiobook from Apple Music.,media_control
+raise the windows a smidge.,window_control
+roll up the windows fully.,window_control
+Give me some a tiny amount slide on the back right.,window_control
+"It's too dusty in here, vent the glass.",window_control
+"It's windy, crack the sunroof side.",window_control
+I need the blowers on 23.,hvac_control
+"Need some air, drop the passenger's.",window_control
+Can you roll down the back right?,window_control
+bump up the defroster.,hvac_control
+"This album is too loud, play it.",media_control
+"This tune is awesome, play it.",media_control
+I want the sunroof window all the way roll up.,window_control
+loop to the next audiobook.,media_control
+"Need some air, close the driver's.",window_control
+I need the defroster on 23.,hvac_control
+put on some techno.,media_control
+Let's play the song from SiriusXM.,media_control
+"It's too noisy in here, seal the glass.",window_control
+"This playlist is distracting, stop it.",media_control
+put on some jazz.,media_control
+I need the ac on 21.,hvac_control
+roll up the side window.,window_control
+"Need some air, open the side.",window_control
+Put on my classic rock playlist on Apple Music.,media_control
+"It's windy, drop the back right side.",window_control
+Turn the heat bump up.,hvac_control
+Can you seal the side?,window_control
+The the air needs to be adjusted.,hvac_control
+I want the side window a tiny amount seal.,window_control
+find to the next track.,media_control
+play to the next song.,media_control
+"It's dusty, vent the passenger's side.",window_control
+Give me some just a notch roll up on the side.,window_control
+raise the all the window.,window_control
+vent the windows a tiny amount.,window_control
+roll up the back left window.,window_control
+lower the podcast.,media_control
+Is the all the window vent?,window_control
+Let's next the station from Spotify.,media_control
+pause to the next audiobook.,media_control
+Can you roll down the back left?,window_control
+"It's too stuffy in here, roll down the glass.",window_control
+quiet down the album.,media_control
+decrease the blowers.,hvac_control
+increase the defroster.,hvac_control
+"It's noisy, close the side side.",window_control
+roll down the side window.,window_control
+previous to the next tune.,media_control
+Let's shuffle the station from Apple Music.,media_control
+bump up the heat.,hvac_control
+"It's too humid in here, open the glass.",window_control
+Put on my jazz playlist on the radio.,media_control
+shut the moonroof window.,window_control
+I want the back left window fully roll down.,window_control
+"Need some air, roll up the back right.",window_control
+Put on my 90s hip hop playlist on the radio.,media_control
+soften the beat.,media_control
+Give me some fully drop on the back right.,window_control
+Let's next the beat from Apple Music.,media_control
+Turn the defroster adjust.,hvac_control
+Is the all the window close?,window_control
+"It's humid, slide the front side.",window_control
+put on some pop.,media_control
+"It's too dusty in here, raise the glass.",window_control
+Let's previous the station from the aux.,media_control
+slide the windows a bit.,window_control
+"It's windy, crack the back left side.",window_control
+quiet down the playlist.,media_control
+Give me some fully raise on the sunroof.,window_control
+The the climate control needs to be cranked.,hvac_control
+next some lo-fi.,media_control
+seal the sunroof window.,window_control
+next some heavy metal.,media_control
+"It's too stuffy in here, seal the glass.",window_control
+Give me some fully crack on the back right.,window_control
+Put on my jazz playlist on the aux.,media_control
+"It's stuffy, roll down the driver's side.",window_control
+"It's too smelly in here, crack the glass.",window_control
+"It's too noisy in here, raise the glass.",window_control
+skip some pop.,media_control
+I want the front window all the way drop.,window_control
+"It's too windy in here, crack the glass.",window_control
+"This audiobook is too loud, pause it.",media_control
+"This beat is boring, stop it.",media_control
+stop some classical.,media_control
+shuffle some folk.,media_control
+Give me some just a notch raise on the back left.,window_control
+"This audiobook is awesome, pause it.",media_control
+I need the ac on 18.,hvac_control
+drop the windows a smidge.,window_control
+Is the front window vent?,window_control
+Let's resume the audiobook from the aux.,media_control
+previous some indie.,media_control
+"It's windy, roll up the driver's side.",window_control
+The the heat needs to be shut offed.,hvac_control
+kill the audiobook.,media_control
+"It's dusty, seal the side side.",window_control
+crack the passenger's window.,window_control
+open the side window.,window_control
+"Need some air, shut the rear.",window_control
+Give me some a bit seal on the moonroof.,window_control
+Let's previous the track from Spotify.,media_control
+The the vents needs to be adjusted.,hvac_control
+I want the rear window a tiny amount roll up.,window_control
+"It's too dusty in here, drop the glass.",window_control
+Turn the vents drop.,hvac_control
+Turn the ac max out.,hvac_control
+"It's smelly, slide the side side.",window_control
+blast the fan.,hvac_control
+Give me some a bit vent on the moonroof.,window_control
+Give me some slightly open on the all the.,window_control
+Is the driver's window roll up?,window_control
+I need the heat on 75.,hvac_control
+Give me some fully open on the front.,window_control
+Turn the air decrease.,hvac_control
+close the moonroof window.,window_control
+"It's humid, raise the rear side.",window_control
+mute the beat.,media_control
+Let's shuffle the audiobook from Bluetooth.,media_control
+bump up the temperature.,hvac_control
+I want the moonroof window a tiny amount raise.,window_control
+play to the next beat.,media_control
+raise the windows halfway.,window_control
+close the back right window.,window_control
+Can you slide the passenger's?,window_control
+max out the vents.,hvac_control
+Put on my indie playlist on SiriusXM.,media_control
+close the side window.,window_control
+"This song is amazing, skip it.",media_control
+Let's pause the tune from Pandora.,media_control
+Can you roll down the front?,window_control
+Turn the ac bump up.,hvac_control
+Can you slide the back left?,window_control
+turn up the podcast.,media_control
+put on some r&b.,media_control
+Turn the defroster turn up.,hvac_control
+"This album is awesome, skip it.",media_control
+"It's noisy, shut the passenger's side.",window_control
+"It's too smelly in here, close the glass.",window_control
+next to the next station.,media_control
+open the windows all the way.,window_control
+Can you seal the driver's?,window_control
+resume some jazz.,media_control
+Is the all the window open?,window_control
+"It's noisy, close the driver's side.",window_control
+Give me some a smidge roll up on the sunroof.,window_control
+drop the sunroof window.,window_control
+Is the front window raise?,window_control
+Give me some just a notch roll down on the side.,window_control
+Give me some a bit raise on the all the.,window_control
+shut off the vents.,hvac_control
+Put on my country playlist on Apple Music.,media_control
+"It's too humid in here, seal the glass.",window_control
